@@ -1,4 +1,4 @@
-const CACHE_NAME = 'chenshitujian-v25';
+const CACHE_NAME = 'chenshitujian-v27';
 const HTML_TIMEOUT = 800;
 const PRECACHE = [
   './',
