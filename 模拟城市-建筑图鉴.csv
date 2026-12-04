@@ -403,3 +403,4 @@
 402,六级巴黎住宅,住宅,巴黎住宅区,,,,,,,,SpriteAtlas65,ParisResidential7,ParisResidential7-1,
 403,六级伦敦住宅,住宅,伦敦住宅区,,,,,,,,SpriteAtlas64,LondonResidential7,LondonResidential7-1,
 404,六级意式风情住宅,住宅,意式住宅,,,,,,,,SpriteAtlas66,ItalianStyleResidential7,ItalianStyleResidential7-1,
+405,苏州园林（大）,区域服务,地标,,粉墙黛瓦围一方庭院，石桥跨过碧池，亭台掩映在绿树间。,,,,幸福度+0.3%、繁荣度+6,IconLandMark,SpriteAtlas51,"SuZhouYuanLinBig, Foundation4-4",SuZhouYuanLinBig1,"[{""Satisfaction"": ""0.3%"", ""Prosperity"": ""6""}]"
