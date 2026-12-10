@@ -398,7 +398,7 @@
 397,云梭大厦,人文服务,娱乐,,玻璃幕墙和菱形骨架勾勒出扬帆般的轻盈造型，是一座充满未来感的城市中心。,,,,人口增加+25%、繁荣度+3,IconEntertainment,SpriteAtlas48,"CloudShuttleResidential3, Foundation2-2",CloudShuttleResidential3-1,"[{""PopulationAdd"": ""25%"", ""Prosperity"": ""3""}]"
 398,科隆大教堂,区域服务,地标,,哥特式双塔高耸入云，尖拱长窗与飞扶壁勾勒出教堂的挺拔轮廓。,,,,人口增加+30%、繁荣度+6,IconLandMark,SpriteAtlas51,"CologneCathedral, Foundation3-4",CologneCathedral1,"[{""PopulationAdd"": ""30%"", ""Prosperity"": ""6""}]"
 399,幼儿园,人文服务,教育,,红瓦教室外，粉色小路串起滑梯与秋千，孩子们尽情玩耍。,,,,人口增加+20%、繁荣度+2,IconEdu,SpriteAtlas60,"Education7, Foundation3-3",Kindergarten1,"[{""PopulationAdd"": ""20%"", ""Prosperity"": ""2""}]"
-400,青藤大学,人文服务,教育,,藤蔓攀上红砖钟楼，学生们在屋顶花园里观察植物、记录四季。,,,,人口增加+20%、繁荣度+2,IconEdu,SpriteAtlas60,"Education8, Foundation4-4",EnvironmentalUniversity1,"[{""PopulationAdd"": ""20%"", ""Prosperity"": ""2""}]"
+400,青藤大学,人文服务,教育,,藤蔓攀上红砖钟楼，学生们在屋顶花园里观察植物、记录四季。,,,,人口增加+30%、繁荣度+2,IconEdu,SpriteAtlas60,"Education8, Foundation4-4",EnvironmentalUniversity1,"[{""PopulationAdd"": ""30%"", ""Prosperity"": ""2""}]"
 401,六级田园木屋住宅,住宅,田园住宅区,,,,,,,,SpriteAtlas67,TokyoResidential7,TokyoResidential7-1,
 402,六级巴黎住宅,住宅,巴黎住宅区,,,,,,,,SpriteAtlas65,ParisResidential7,ParisResidential7-1,
 403,六级伦敦住宅,住宅,伦敦住宅区,,,,,,,,SpriteAtlas64,LondonResidential7,LondonResidential7-1,
