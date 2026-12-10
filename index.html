@@ -943,11 +943,9 @@ if ('serviceWorker' in navigator) {
 /* 更新公告：以后每次更新，修改 SITE_VERSION 和 WHATS_NEW 即可。
    同一版本只在玩家第一次访问时提示一次，关闭后写入本地记录，不再重复弹出。 */
 (function(){
-  const SITE_VERSION = '2026.12.04.2';
+  const SITE_VERSION = '2026.12.10';
   const WHATS_NEW = [
-    '新增「苏州园林（大）」金色地标图鉴：4×4 占地、24×24 覆盖，幸福度 +0.3%、繁荣度 +6',
-    '新增「科隆大教堂」「幼儿园」「青藤大学」图鉴，含占地、覆盖范围与人口加成',
-    '新增四款六级住宅外观变体：田园木屋、巴黎、伦敦、意式风情'
+    '「青藤大学」人口加成从 20% 调整为 30%'
   ];
   const KEY = 'ctj_whatsnew_seen';
   const box = document.getElementById('whatsnew');
