@@ -404,3 +404,6 @@
 403,六级伦敦住宅,住宅,伦敦住宅区,,,,,,,,SpriteAtlas64,LondonResidential7,LondonResidential7-1,
 404,六级意式风情住宅,住宅,意式住宅,,,,,,,,SpriteAtlas66,ItalianStyleResidential7,ItalianStyleResidential7-1,
 405,苏州园林（大）,区域服务,地标,,粉墙黛瓦围一方庭院，石桥跨过碧池，亭台掩映在绿树间。,,,,幸福度+0.3%、繁荣度+6,IconLandMark,SpriteAtlas51,"SuZhouYuanLinBig, Foundation4-4",SuZhouYuanLinBig1,"[{""Satisfaction"": ""0.3%"", ""Prosperity"": ""6""}]"
+406,水晶小屋,区域服务,地标,,红色木屋坐落在雪坡上，石阶通向门廊，小鹿在松树间探头。,,,,幸福度+0.3%、繁荣度+6,IconLandMark,SpriteAtlas51,"CrystalHouse, Foundation4-4",CrystalHouse,"[{""Satisfaction"": ""0.3%"", ""Prosperity"": ""6""}]"
+407,雪松小屋,住宅,雪松小屋,,覆雪的木屋藏在松林间，门前的松树挂着金色彩带，为冬日添了几分暖意。,,,,人口+1300、繁荣度+3,,SpriteAtlas68,"SnowResidential1, Foundation2-2",SnowResidential1-1,"[{""Population"": ""1300"", ""Prosperity"": ""3""}]"
+408,雪松小屋,住宅,雪松小屋,,,,,,,,SpriteAtlas68,"SnowResidential2, Foundation2-2",SnowResidential2-1,
