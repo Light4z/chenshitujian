@@ -405,7 +405,7 @@ RAW_DATA.push(
 {"id":404,"name":"六级意式风情住宅","cat":"住宅","sub":"意式住宅","desc":"","detail":"","cost":"","buffs":[],"unlock":[],"icon":"","sprite":"ItalianStyleResidential7-1","ui":false,"prefab":"ItalianStyleResidential7","atlas":"SpriteAtlas66"},
 {"id":405,"name":"苏州园林（大）","cat":"区域服务","sub":"地标","desc":"粉墙黛瓦围一方庭院，石桥跨过碧池，亭台掩映在绿树间。","detail":"","cost":"","buffs":[["幸福度","0.3%"],["繁荣度","6"]],"unlock":[],"icon":"IconLandMark","sprite":"SuZhouYuanLinBig1","ui":false,"prefab":"SuZhouYuanLinBig, Foundation4-4","atlas":"SpriteAtlas51"},
 {"id":406,"name":"水晶小屋","cat":"区域服务","sub":"地标","desc":"红色木屋坐落在雪坡上，石阶通向门廊，小鹿在松树间探头。","detail":"","cost":"","buffs":[["幸福度","0.3%"],["繁荣度","6"]],"unlock":[],"icon":"IconLandMark","sprite":"CrystalHouse","ui":false,"prefab":"CrystalHouse, Foundation4-4","atlas":"SpriteAtlas51"},
-{"id":407,"name":"雪松小屋","cat":"住宅","sub":"雪松小屋","desc":"覆雪的木屋藏在松林间，门前的松树挂着金色彩带，为冬日添了几分暖意。","detail":"","cost":"","buffs":[["人口增加","1300"],["繁荣度","3"]],"unlock":[],"icon":"","sprite":"SnowResidential1-1","ui":false,"prefab":"SnowResidential1, Foundation2-2","atlas":"SpriteAtlas68"},
+{"id":407,"name":"雪松小屋","cat":"住宅","sub":"雪松小屋","desc":"覆雪的木屋藏在松林间，门前的松树挂着金色彩带，为冬日添了几分暖意。","detail":"","cost":"","buffs":[["人口","1300"],["繁荣度","3"]],"unlock":[],"icon":"","sprite":"SnowResidential1-1","ui":false,"prefab":"SnowResidential1, Foundation2-2","atlas":"SpriteAtlas68"},
 {"id":408,"name":"雪松小屋","cat":"住宅","sub":"雪松小屋","desc":"","detail":"","cost":"","buffs":[],"unlock":[],"icon":"","sprite":"SnowResidential2-1","ui":false,"prefab":"SnowResidential2, Foundation2-2","atlas":"SpriteAtlas68"}
 );
 const DATA = RAW_DATA.filter(d=>!EXCLUDED_CATS.has(d.cat) && !HIDDEN_IDS.has(d.id));
@@ -611,6 +611,7 @@ function mediaHTML(entry, big){
 }
 const SAT_TERRAINS = ['高山','地标','景观'];
 function boostInfo(d){
+  if(d.cat === '住宅') return null; /* 住宅人口是基础人口，不参与加成建筑排行榜 */
   const geo = AREA_DATA[d.id];
   if(!geo || geo.length < 4) return null;
   const edgeTerrain = d.sub==='高山' || d.sub==='沙滩';
