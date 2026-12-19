@@ -332,19 +332,19 @@
 331,摩登住宅,住宅,摩登住宅,,明快色彩与现代建筑线条交织，成为街区中亮眼的潮流地标。,,,,人口+1300、繁荣度+3,,SpriteAtlas50,ModernResidential12,ModernResidential1-2-1,"[{""Population"": ""6,601,1300,人口"", ""Prosperity"": ""6,603,3,繁荣度""}]"
 332,摩登住宅,住宅,摩登住宅,,,,,,,,SpriteAtlas50,ModernResidential23,ModernResidential2-3-1,
 333,高级摩登住宅,住宅,高级摩登住宅,,流线型露台与绚丽灯牌交织，展现充满活力的都市生活气息。,,,,人口+1450、繁荣度+4,,SpriteAtlas50,ModernResidential11,ModernResidential1-1-1,"[{""Population"": ""6,601,1450,人口"", ""Prosperity"": ""6,603,4,繁荣度""}]"
-334,高级摩登住宅,住宅,高级摩登住宅,,,,,,,,SpriteAtlas50,ModernResidential22,ModernResidential2-2-1,
+334,高级摩登住宅,住宅,高级摩登住宅,,,,,,人口+2230、繁荣度+5,,SpriteAtlas50,ModernResidential22,ModernResidential2-2-1,"[{""Population"": ""6,601,2230,人口"", ""Prosperity"": ""6,603,5,繁荣度""}]"
 335,高级摩登住宅,住宅,高级摩登住宅,,,,,,,,SpriteAtlas50,ModernResidential13,ModernResidential1-3-1,
 336,Omega住宅I型,住宅,Omega住宅I型,,未来科技融入日常起居，在繁忙都市中构筑温暖舒适的理想居所。,,市长等级 45,,人口+50、繁荣度+1,,SpriteAtlas52,OmegaResidential1,OmegaResidential1-1,"[{""player_level"": 45}, {""Population"": ""6,601,50,人口"", ""Prosperity"": ""6,603,1,繁荣度""}]"
-337,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,,,SpriteAtlas52,OmegaResidential2,OmegaResidential2-1,"[{""player_level"": 45}]"
-338,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,,,SpriteAtlas52,OmegaResidential3,OmegaResidential3-1,"[{""player_level"": 45}]"
-339,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,,,SpriteAtlas52,OmegaResidential4,OmegaResidential4-1,"[{""player_level"": 45}]"
-340,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,,,SpriteAtlas52,OmegaResidential5,OmegaResidential5-1,"[{""player_level"": 45}]"
+337,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,人口+240、繁荣度+2,,SpriteAtlas52,OmegaResidential2,OmegaResidential2-1,"[{""player_level"": 45}, {""Population"": ""6,601,240,人口"", ""Prosperity"": ""6,603,2,繁荣度""}]"
+338,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,人口+450、繁荣度+3,,SpriteAtlas52,OmegaResidential3,OmegaResidential3-1,"[{""player_level"": 45}, {""Population"": ""6,601,450,人口"", ""Prosperity"": ""6,603,3,繁荣度""}]"
+339,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,人口+1050、繁荣度+4,,SpriteAtlas52,OmegaResidential4,OmegaResidential4-1,"[{""player_level"": 45}, {""Population"": ""6,601,1050,人口"", ""Prosperity"": ""6,603,4,繁荣度""}]"
+340,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,人口+1860、繁荣度+5,,SpriteAtlas52,OmegaResidential5,OmegaResidential5-1,"[{""player_level"": 45}, {""Population"": ""6,601,1860,人口"", ""Prosperity"": ""6,603,5,繁荣度""}]"
 341,Omega住宅I型,住宅,Omega住宅I型,,,,市长等级 45,,,,SpriteAtlas52,OmegaResidential6,OmegaResidential6-1,"[{""player_level"": 45}]"
 342,Omega住宅II型,住宅,Omega住宅II型,,智慧生活与悠然居住相融合，为都市居民营造从容雅致的生活空间。,,市长等级 45,,人口+1800、繁荣度+3,,SpriteAtlas53,OmegaResidential7,OmegaResidential7-1,"[{""player_level"": 45}, {""Population"": ""6,601,1800,人口"", ""Prosperity"": ""6,603,3,繁荣度""}]"
 343,Omega住宅II型,住宅,Omega住宅II型,,,,市长等级 45,,,,SpriteAtlas53,OmegaResidential8,OmegaResidential8-1,"[{""player_level"": 45}]"
 344,Omega住宅III型,住宅,Omega住宅III型,,前沿科技与理想人居相汇，承载面向未来的都市生活愿景。,,市长等级 45,,人口+240、繁荣度+1,,SpriteAtlas54,OmegaResidential9,OmegaResidential9-1,"[{""player_level"": 45}, {""Population"": ""6,601,240,人口"", ""Prosperity"": ""6,603,1,繁荣度""}]"
-345,Omega住宅III型,住宅,Omega住宅III型,,,,市长等级 45,,,,SpriteAtlas54,OmegaResidential10,OmegaResidential10-1,"[{""player_level"": 45}]"
-346,Omega住宅III型,住宅,Omega住宅III型,,,,市长等级 45,,,,SpriteAtlas54,OmegaResidential11,OmegaResidential11-1,"[{""player_level"": 45}]"
+345,Omega住宅III型,住宅,Omega住宅III型,,,,市长等级 45,,人口+750、繁荣度+3,,SpriteAtlas54,OmegaResidential10,OmegaResidential10-1,"[{""player_level"": 45}, {""Population"": ""6,601,750,人口"", ""Prosperity"": ""6,603,3,繁荣度""}]"
+346,Omega住宅III型,住宅,Omega住宅III型,,,,市长等级 45,,人口+1860、繁荣度+4,,SpriteAtlas54,OmegaResidential11,OmegaResidential11-1,"[{""player_level"": 45}, {""Population"": ""6,601,1860,人口"", ""Prosperity"": ""6,603,4,繁荣度""}]"
 347,Omega住宅III型,住宅,Omega住宅III型,,,,市长等级 45,,,,SpriteAtlas54,OmegaResidential12,OmegaResidential12-1,"[{""player_level"": 45}]"
 348,基克拉迪住宅,住宅,基克拉迪住宅,,洁白墙面配上湛蓝屋顶，在阳光下尽显爱琴海的浪漫与悠闲。,,市长等级 45,,人口+240、繁荣度+1,,SpriteAtlas57,CycladesResidential1,CycladesResidential1-1,"[{""player_level"": 45}, {""Population"": ""6,601,240,人口"", ""Prosperity"": ""6,603,1,繁荣度""}]"
 349,基克拉迪住宅,住宅,基克拉迪住宅,,,,市长等级 45,,,,SpriteAtlas57,CycladesResidential2,CycladesResidential2-1,"[{""player_level"": 45}]"
@@ -406,4 +406,4 @@
 405,苏州园林（大）,区域服务,地标,,粉墙黛瓦围一方庭院，石桥跨过碧池，亭台掩映在绿树间。,,,,幸福度+0.3%、繁荣度+6,IconLandMark,SpriteAtlas51,"SuZhouYuanLinBig, Foundation4-4",SuZhouYuanLinBig1,"[{""Satisfaction"": ""0.3%"", ""Prosperity"": ""6""}]"
 406,水晶小屋,区域服务,地标,,红色木屋坐落在雪坡上，石阶通向门廊，小鹿在松树间探头。,,,,幸福度+0.3%、繁荣度+6,IconLandMark,SpriteAtlas51,"CrystalHouse, Foundation4-4",CrystalHouse,"[{""Satisfaction"": ""0.3%"", ""Prosperity"": ""6""}]"
 407,雪松小屋,住宅,雪松小屋,,覆雪的木屋藏在松林间，门前的松树挂着金色彩带，为冬日添了几分暖意。,,,,人口+1300、繁荣度+3,,SpriteAtlas68,"SnowResidential1, Foundation2-2",SnowResidential1-1,"[{""Population"": ""1300"", ""Prosperity"": ""3""}]"
-408,雪松小屋,住宅,雪松小屋,,,,,,,,SpriteAtlas68,"SnowResidential2, Foundation2-2",SnowResidential2-1,
+408,雪松小屋,住宅,雪松小屋,,,,,,人口+3050、繁荣度+6,,SpriteAtlas68,"SnowResidential2, Foundation2-2",SnowResidential2-1,"[{""Population"": ""6,601,3050,人口"", ""Prosperity"": ""6,603,6,繁荣度""}]"

@@ -434,19 +434,22 @@ const RES_NAME_POP = {
 };
 const RES_SPECIAL_POP = {
   ModernResidential12:1300, ModernResidential23:3050,
-  ModernResidential11:1450, ModernResidential22:null, ModernResidential13:3610,
-  OmegaResidential1:50, OmegaResidential2:null, OmegaResidential3:null,
-  OmegaResidential4:null, OmegaResidential5:null, OmegaResidential6:3050,
+  ModernResidential11:1450, ModernResidential22:2230, ModernResidential13:3610,
+  OmegaResidential1:50, OmegaResidential2:240, OmegaResidential3:450,
+  OmegaResidential4:1050, OmegaResidential5:1860, OmegaResidential6:3050,
   OmegaResidential7:1800, OmegaResidential8:3600,
-  OmegaResidential9:240, OmegaResidential10:null, OmegaResidential11:null, OmegaResidential12:3050,
+  OmegaResidential9:240, OmegaResidential10:750, OmegaResidential11:1860, OmegaResidential12:3050,
   OmegaResidential13:1800, OmegaResidential14:3600,
   CloudShuttleResidential1:2000, CloudShuttleResidential2:4150,
-  CycladesResidential1:240, CycladesResidential2:750, CycladesResidential3:1860, CycladesResidential4:3050
+  CycladesResidential1:240, CycladesResidential2:750, CycladesResidential3:1860, CycladesResidential4:3050,
+  SnowResidential1:1300, SnowResidential2:3050
 };
 function residentialPopulation(d){
   if(d.cat!=='住宅') return null;
   if(RES_NAME_POP[d.name] != null) return RES_NAME_POP[d.name];
-  if(Object.prototype.hasOwnProperty.call(RES_SPECIAL_POP, d.prefab)) return RES_SPECIAL_POP[d.prefab];
+  /* prefab 可能带附加项（如 "SnowResidential1, Foundation2-2"），取首段匹配 */
+  const prefabKey = (d.prefab||'').split(',')[0].trim();
+  if(Object.prototype.hasOwnProperty.call(RES_SPECIAL_POP, prefabKey)) return RES_SPECIAL_POP[prefabKey];
   const m = d.name.match(/^([一二三四五六])级/);
   const group = RES_SUB_GROUP[d.sub];
   if(m && group) return RES_POP_BY_LEVEL[group][RES_LEVELS[m[1]]-1];
@@ -847,14 +850,17 @@ const RES_PREFAB_LEVEL = {
   OmegaResidential9:1, OmegaResidential10:2, OmegaResidential11:3, OmegaResidential12:4,
   OmegaResidential13:1, OmegaResidential14:2,
   CycladesResidential1:1, CycladesResidential2:2, CycladesResidential3:3, CycladesResidential4:4,
-  CloudShuttleResidential1:1, CloudShuttleResidential2:2
+  CloudShuttleResidential1:1, CloudShuttleResidential2:2,
+  SnowResidential1:1, SnowResidential2:2
 };
 const RES_LEVEL_CN = ['','一','二','三','四','五','六'];
 function resSeriesName(d){ return RES_SERIES[d.sub] || d.sub; }
 function resLevelOf(d){
   const m = d.name.match(/^([一二三四五六])级/);
   if(m) return RES_LEVELS[m[1]];
-  return RES_NAME_LEVEL[d.name] || RES_PREFAB_LEVEL[d.prefab] || 0;
+  /* prefab 可能带附加项，取首段匹配 */
+  const prefabKey = (d.prefab||'').split(',')[0].trim();
+  return RES_NAME_LEVEL[d.name] || RES_PREFAB_LEVEL[prefabKey] || 0;
 }
 function renderPopulation(){
   const box = $('#pop-grid');
@@ -951,9 +957,9 @@ if ('serviceWorker' in navigator) {
 /* 更新公告：以后每次更新，修改 SITE_VERSION 和 WHATS_NEW 即可。
    同一版本只在玩家第一次访问时提示一次，关闭后写入本地记录，不再重复弹出。 */
 (function(){
-  const SITE_VERSION = '2026.12.18';
+  const SITE_VERSION = '2026.12.19';
   const WHATS_NEW = [
-    '同步最新游戏数据：更新区域服务建筑的满意度数值'
+    '补齐所有住宅的基础人口数据'
   ];
   const KEY = 'ctj_whatsnew_seen';
   const box = document.getElementById('whatsnew');
