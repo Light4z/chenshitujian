@@ -394,7 +394,7 @@
 393,彩轮长廊,区域服务,景观,,四面彩轮沿步道排开，花瓣与星芒相映，彩旗迎风轻扬。 景观类建筑无需道路即可生效！,,,,幸福度+1%、繁荣度+2,IconLandscape,SpriteAtlas56,"Landscape18, Foundation2-1",LandScape18-1,"[{""Satisfaction"": ""1%"", ""Prosperity"": ""2""}]"
 394,晴湾公寓,住宅,晴湾公寓,,屋顶铺着蓝色太阳能板，阳台如波浪起伏，红色屋顶围出露天小院。,,,,人口+2000、繁荣度+4,,SpriteAtlas61,CloudShuttleResidential1,CloudShuttleResidential1-1,"[{""Population"": ""2000"", ""Prosperity"": ""4""}]"
 395,晴湾公寓,住宅,晴湾公寓,,,,,,,,SpriteAtlas61,CloudShuttleResidential2,CloudShuttleResidential2-1,
-396,圣诞剧场,人文服务,娱乐,,圣诞帽下的梦幻舞台，彩灯闪耀，礼盒环绕，一场满载欢笑与惊喜的圣诞演出即将开幕。,,,,人口增加+20%、繁荣度+3,IconEntertainment,SpriteAtlas59,"ChristmasTheater, Foundation3-3",ChristmasTheater1,"[{""PopulationAdd"": ""20%"", ""Prosperity"": ""3""}]"
+396,圣诞剧场,人文服务,娱乐,,圣诞帽下的梦幻舞台，彩灯闪耀，礼盒环绕，一场满载欢笑与惊喜的圣诞演出即将开幕。,,,,人口增加+30%、繁荣度+3,IconEntertainment,SpriteAtlas59,"ChristmasTheater, Foundation3-3",ChristmasTheater1,"[{""PopulationAdd"": ""20%"", ""Prosperity"": ""3""}]"
 397,云梭大厦,人文服务,娱乐,,玻璃幕墙和菱形骨架勾勒出扬帆般的轻盈造型，是一座充满未来感的城市中心。,,,,人口增加+25%、繁荣度+3,IconEntertainment,SpriteAtlas48,"CloudShuttleResidential3, Foundation2-2",CloudShuttleResidential3-1,"[{""PopulationAdd"": ""25%"", ""Prosperity"": ""3""}]"
 398,科隆大教堂,区域服务,地标,,哥特式双塔高耸入云，尖拱长窗与飞扶壁勾勒出教堂的挺拔轮廓。,,,,人口增加+30%、繁荣度+6,IconLandMark,SpriteAtlas51,"CologneCathedral, Foundation3-4",CologneCathedral1,"[{""PopulationAdd"": ""30%"", ""Prosperity"": ""6""}]"
 399,幼儿园,人文服务,教育,,红瓦教室外，粉色小路串起滑梯与秋千，孩子们尽情玩耍。,,,,人口增加+20%、繁荣度+2,IconEdu,SpriteAtlas60,"Education7, Foundation3-3",Kindergarten1,"[{""PopulationAdd"": ""20%"", ""Prosperity"": ""2""}]"
@@ -407,3 +407,6 @@
 406,水晶小屋,区域服务,地标,,红色木屋坐落在雪坡上，石阶通向门廊，小鹿在松树间探头。,,,,幸福度+0.3%、繁荣度+6,IconLandMark,SpriteAtlas51,"CrystalHouse, Foundation4-4",CrystalHouse,"[{""Satisfaction"": ""0.3%"", ""Prosperity"": ""6""}]"
 407,雪松小屋,住宅,雪松小屋,,覆雪的木屋藏在松林间，门前的松树挂着金色彩带，为冬日添了几分暖意。,,,,人口+1300、繁荣度+3,,SpriteAtlas68,"SnowResidential1, Foundation2-2",SnowResidential1-1,"[{""Population"": ""1300"", ""Prosperity"": ""3""}]"
 408,雪松小屋,住宅,雪松小屋,,,,,,人口+3050、繁荣度+6,,SpriteAtlas68,"SnowResidential2, Foundation2-2",SnowResidential2-1,"[{""Population"": ""6,601,3050,人口"", ""Prosperity"": ""6,603,6,繁荣度""}]"
+409,雪鹿山居,住宅,雪鹿山居,,层叠的木楼错落伸展，一只冰蓝色小鹿立在雪顶上，楼下的圣诞树戴着金色星星。,,,,人口+1300、繁荣度+3,,SpriteAtlas69,"SnowResidential3, Foundation2-2",SnowResidential3-1,"[{""Population"": ""1300"", ""Prosperity"": ""3""}]"
+410,雪鹿山居,住宅,雪鹿山居,,,,,,人口+3050、繁荣度+6,,SpriteAtlas69,"SnowResidential4, Foundation2-2",SnowResidential4-1,"[{""Population"": ""6,601,3050,人口"", ""Prosperity"": ""6,603,6,繁荣度""}]"
+411,圣诞礼盒馆,人文服务,娱乐,,金色蝴蝶结系在覆雪的圆顶上，松枝花环绕着玻璃外墙，像一份等着拆开的圣诞礼物。,,,,人口增加+20%、繁荣度+2,IconEntertainment,SpriteAtlas59,"ChristmasGiftBoxShop, Foundation2-2",ChristmasBow1,"[{""PopulationAdd"": ""20%"", ""Prosperity"": ""2""}]"
